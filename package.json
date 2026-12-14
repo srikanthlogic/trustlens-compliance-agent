@@ -1,0 +1,15 @@
+{
+  "name": "trustlens-compliance-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TrustLens Compliance's PlayPulse agent: Builds a per-country trust matrix for ~60 finance/health apps: availability across 10 storefronts, permission counts and data-safety presence in 8 countries, then deep-dives the highest-risk apps with exports and 1-star paging. Risk scores are this agent's own documented heuristic over API data.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node agent.mjs",
+    "dry-run": "node agent.mjs --dry-run"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
